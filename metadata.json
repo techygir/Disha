@@ -1,0 +1,7 @@
+{
+  "name": "Disha",
+  "description": "Your confidential AI companion for mental wellness.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
